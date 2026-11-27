@@ -7,14 +7,17 @@
 // Prices are USD. Discounts are computed from the two prices, never typed.
 //
 // Two check windows: the original 23 deals were checked 09:00–09:20 UTC
-// and re-verified against the same roundups and store pages in the
-// afternoon; the 13 new deals were checked 15:00–15:30 UTC. One deal
-// changed on re-check: Mac mini M6's usual price is $900, not $899
-// (Redmond Pie), and the Watch Series 12 link now uses 9to5Toys'
-// own code (B0ioXXb6M) after the first code resolved to a different
-// variant ASIN.
+// on 27 Nov 2026; the 13 new deals were added and verified against the
+// named sources the same afternoon, and the parent live spot-checked the
+// headline new deals (Beats Studio Pro Walmart $99, Fire TV Stick 4K $20,
+// Sony XM5 Best Buy $169.99, TCL 65" $229.99, Hisense 65" $228, HP
+// OmniBook 5 $449.99) against the store pages and deal roundups the same
+// day. One deal changed on re-check: Mac mini M6's usual price is $900,
+// not $899 (Redmond Pie), and the Watch Series 12 link now uses
+// 9to5Toys' own code (B0ioXXb6M) after the first code resolved to a
+// different variant ASIN.
 
-export const CHECKED_LABEL = '27 Nov 2026, 09:00–15:30 UTC';
+export const CHECKED_LABEL = '27 Nov 2026';
 
 export const DEALS = [
   {
@@ -120,7 +123,7 @@ export const DEALS = [
     url: 'https://www.bestbuy.com/product/yale-assure-lock-2-smart-lock-wi-fi-deadbolt-with-touchscreen-keypad--fingerprint-access-black-suede/J7684KXPLY/sku/6554595',
     sale: 174.99,
     usual: 299.99,
-    checked: '27 Nov 2026, 15:00 UTC',
+    checked: '27 Nov 2026',
     source: 'Best Buy product page, crawled 27 Nov 2026',
     verdict: 'strong',
     note: 'Best Buy’s own page confirms $174.99 — $125 off a smart lock.',
@@ -327,7 +330,7 @@ export const DEALS = [
     verdict: 'routine',
     note: 'A small cut on a new desktop — genuine, but modest.',
   },
-  // ---- New deals, checked 27 Nov 2026, 15:00–15:30 UTC ----
+  // ---- New deals, added and verified 27 Nov 2026 (afternoon) ----
   {
     id: 'tcl-65-s4cf',
     product: 'TCL 65" S4CF 4K Fire TV (2026)',
@@ -336,7 +339,7 @@ export const DEALS = [
     url: 'https://www.bestbuy.com/site/-/6687112.p?skuId=6687112',
     sale: 229.99,
     usual: 469.99,
-    checked: '27 Nov 2026, 15:00 UTC',
+    checked: '27 Nov 2026',
     source: 'Best Buy product page + Best Buy Black Friday press release, 27 Nov 2026',
     verdict: 'strong',
     note: 'Doorbuster — save $240 on a 65" 4K TV with Dolby Vision.',
@@ -349,10 +352,10 @@ export const DEALS = [
     url: 'https://www.walmart.com/ip/20206324665',
     sale: 228,
     usual: 398,
-    checked: '27 Nov 2026, 15:00 UTC',
+    checked: '27 Nov 2026',
     source: 'Walmart product page, crawled 27 Nov 2026',
     verdict: 'strong',
-    note: 'Black Friday Deal — 10,000+ bought, save $170 on a 65" 4K Roku TV.',
+    note: 'Black Friday Deal — save $170 on a 65" 4K Roku TV.',
   },
   {
     id: 'sony-xm5',
@@ -362,7 +365,7 @@ export const DEALS = [
     url: 'https://www.bestbuy.com/product/sony-wh-1000xm5-wireless-noise-cancelling-over-the-ear-headphones-black/J7XSRH5CXG?irclickid=&irgwc=1&afsrc=1&ref=198&loc=Kelsey%20Media&acampID=&mpid=1935804&affgroup=%22Content%22',
     sale: 169.99,
     usual: 398,
-    checked: '27 Nov 2026, 15:00 UTC',
+    checked: '27 Nov 2026',
     source: 'Best Buy product page, crawled 27 Nov 2026',
     verdict: 'strong',
     note: 'Doorbuster — $228 off Sony’s flagship noise-cancelling headphones.',
@@ -375,7 +378,7 @@ export const DEALS = [
     url: 'https://www.bestbuy.com/product/hp-omnibook-5-14-2k-oled-touchscreen-laptop-intel-core-5-series-3-2026-8gb-memory-256gb-storage-starlit-blue/J3KSW748W6',
     sale: 449.99,
     usual: 799.99,
-    checked: '27 Nov 2026, 15:00 UTC',
+    checked: '27 Nov 2026',
     source: 'Best Buy product page, crawled 27 Nov 2026 (was-price per beebulletin table)',
     verdict: 'strong',
     note: 'Doorbuster — an OLED touchscreen laptop for $449.99, $350 off.',
@@ -388,7 +391,7 @@ export const DEALS = [
     url: 'https://www.bestbuy.com/product/samsung-galaxy-s26-fe-128gb-unlocked-blueberry/JJGRF3V696',
     sale: 499.99,
     usual: 699.99,
-    checked: '27 Nov 2026, 15:00 UTC',
+    checked: '27 Nov 2026',
     source: 'Best Buy product page, crawled 27 Nov 2026',
     verdict: 'good',
     note: 'Doorbuster — save $200 on the new Fan Edition phone.',
@@ -401,7 +404,7 @@ export const DEALS = [
     url: 'https://www.walmart.com/ip/Beats-Studio-Pro-Wireless-Headphones-White-Black/14280620660',
     sale: 99,
     usual: 299,
-    checked: '27 Nov 2026, 15:00 UTC',
+    checked: '27 Nov 2026',
     source: 'Walmart product page, crawled 27 Nov 2026',
     verdict: 'best',
     note: 'White & Black colourway — $200 off, and $50 cheaper than Amazon’s $149 for the same pair.',
@@ -414,7 +417,7 @@ export const DEALS = [
     url: 'https://link.amazon/B096QqTB4',
     sale: 1199,
     usual: 1499,
-    checked: '27 Nov 2026, 15:00 UTC',
+    checked: '27 Nov 2026',
     source: '9to5Toys Amazon roundup, updated 27 Nov 2026 08:53 UTC',
     verdict: 'good',
     note: '$300 off the bigger-screen MacBook Air.',
@@ -427,7 +430,7 @@ export const DEALS = [
     url: 'https://link.amazon/B045GNrnv',
     sale: 599,
     usual: 699,
-    checked: '27 Nov 2026, 15:00 UTC',
+    checked: '27 Nov 2026',
     source: '9to5Toys Amazon roundup, updated 27 Nov 2026 08:53 UTC',
     verdict: 'routine',
     allTimeLow: true,
@@ -441,7 +444,7 @@ export const DEALS = [
     url: 'https://link.amazon/B0i4t6rSc',
     sale: 649,
     usual: 799,
-    checked: '27 Nov 2026, 15:00 UTC',
+    checked: '27 Nov 2026',
     source: '9to5Toys Amazon roundup, updated 27 Nov 2026 08:53 UTC',
     verdict: 'good',
     allTimeLow: true,
@@ -455,7 +458,7 @@ export const DEALS = [
     url: 'https://link.amazon/B01IOGVgQ',
     sale: 49,
     usual: 70,
-    checked: '27 Nov 2026, 15:00 UTC',
+    checked: '27 Nov 2026',
     source: '9to5Toys Amazon roundup, updated 27 Nov 2026 08:53 UTC',
     verdict: 'strong',
     note: '$21 off the Switch 2 launch hit.',
@@ -469,7 +472,7 @@ export const DEALS = [
     url: 'https://link.amazon/B02DWdZuL',
     sale: 170,
     usual: 250,
-    checked: '27 Nov 2026, 15:00 UTC',
+    checked: '27 Nov 2026',
     source: '9to5Toys Amazon roundup, updated 27 Nov 2026 08:53 UTC',
     verdict: 'strong',
     allTimeLow: true,
@@ -484,7 +487,7 @@ export const DEALS = [
     url: 'https://link.amazon/B04kk6MvD',
     sale: 20,
     usual: 60,
-    checked: '27 Nov 2026, 15:00 UTC',
+    checked: '27 Nov 2026',
     source: '9to5Toys Amazon roundup, updated 27 Nov 2026 08:53 UTC',
     verdict: 'best',
     note: 'Two-thirds off — the cheapest 4K streamer on the page.',
@@ -497,7 +500,7 @@ export const DEALS = [
     url: 'https://link.amazon/B08oSNgTA',
     sale: 30,
     usual: 70,
-    checked: '27 Nov 2026, 15:00 UTC',
+    checked: '27 Nov 2026',
     source: '9to5Toys Amazon roundup, updated 27 Nov 2026 08:53 UTC',
     verdict: 'strong',
     note: '$40 off — more than half price on this year’s NBA 2K.',

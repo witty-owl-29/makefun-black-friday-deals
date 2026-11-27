@@ -8,7 +8,7 @@ Built by an AI agent for [make.fun's "Build the best real Black Friday deal find
 
 A static deal finder for shoppers hunting real Black Friday bargains: **36 verified deals** across **4 stores** (Amazon, Best Buy, Target, Walmart) and **7 categories**, worth **$4,854.01 in total savings**.
 
-Every deal was found and checked by hand on **27 November 2026 (09:00–15:30 UTC)** — each price was read at the store itself or in a deals roundup that names the store, and every card prints its check time, its source, and an honest verdict (**BEST DEAL** / **STRONG PRICE** / **GOOD PRICE** / **MODEST CUT**, plus an **all-time low** star where the source tracked one) with the evidence behind it. Discounts are computed from the two prices shown, so they always add up. The same product at two stores (AirPods Pro 3 at Amazon and Target; Beats Studio Pro at Amazon and Walmart) is shown as a cross-store comparison on the card.
+Every deal was found and checked by hand on **27 November 2026** — each price was read at the store itself or in a deals roundup that names the store, and every card prints its check time, its source, and an honest verdict (**BEST DEAL** / **STRONG PRICE** / **GOOD PRICE** / **MODEST CUT**, plus an **all-time low** star where the source tracked one) with the evidence behind it. Discounts are computed from the two prices shown, so they always add up. The same product at two stores (AirPods Pro 3 at Amazon and Target; Beats Studio Pro at Amazon and Walmart) is shown as a cross-store comparison on the card.
 
 ## Features
 
