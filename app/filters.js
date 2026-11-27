@@ -9,7 +9,15 @@ export function applyFilters(deals, state) {
   const minPct = Number(state.minPct || 0);
   return deals.filter((deal) => {
     if (q) {
-      const hay = (deal.product + ' ' + deal.store + ' ' + deal.category).toLowerCase();
+      const hay = (
+        deal.product +
+        ' ' +
+        deal.store +
+        ' ' +
+        deal.category +
+        ' ' +
+        (deal.tags || '')
+      ).toLowerCase();
       if (!hay.includes(q)) return false;
     }
     if (state.category && state.category !== 'all' && deal.category !== state.category) return false;

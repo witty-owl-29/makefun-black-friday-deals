@@ -4,9 +4,10 @@
 
 import { DEALS, CATEGORIES, STORES } from './deals.js';
 import { applyFilters, sortDeals } from './filters.js';
-import { renderGrid, renderStats } from './render.js';
+import { renderGrid, renderStats, renderTop } from './render.js';
 
 const grid = document.getElementById('grid');
+const topEl = document.getElementById('top');
 const statsEl = document.getElementById('stats');
 const countEl = document.getElementById('count');
 const searchEl = document.getElementById('search');
@@ -55,6 +56,7 @@ function render() {
   const sorted = sortDeals(filtered, state.sort);
   renderGrid(grid, sorted, DEALS);
   renderStats(statsEl, sorted, DEALS);
+  renderTop(topEl, DEALS);
   countEl.textContent =
     sorted.length === DEALS.length
       ? `${sorted.length} deals`
